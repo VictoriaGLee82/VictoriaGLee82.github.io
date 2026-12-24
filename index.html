@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Victoria G. Lee portfolio</title>
+<link rel="canonical" href="https://victoriaglee82.github.io/">
+<meta name="description" content="Victoria G. Lee: AI product builder and BBA FinTech student at SAIT in Calgary. Case studies in AI orchestration, prompt engineering, product management and fintech.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Victoria G. Lee | AI Product Builder">
+<meta property="og:description" content="Case studies in AI products, prompt engineering and fintech by a BBA FinTech student at SAIT in Calgary.">
+<meta property="og:url" content="https://victoriaglee82.github.io/">
+<meta property="og:image" content="https://victoriaglee82.github.io/img/headshot.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Victoria G. Lee",
+    "jobTitle": "AI Product Builder",
+    "description": "BBA Financial Technology and Innovation student at SAIT (graduating April 2027) who designs products, writes prompts and directs AI tools to build them.",
+    "address": {"@type": "PostalAddress", "addressLocality": "Calgary", "addressRegion": "AB", "addressCountry": "CA"},
+    "alumniOf": [
+      {"@type": "CollegeOrUniversity", "name": "Southern Alberta Institute of Technology (SAIT)"},
+      {"@type": "CollegeOrUniversity", "name": "Trinity Western University"},
+      {"@type": "CollegeOrUniversity", "name": "University of Calgary"}
+    ],
+    "knowsAbout": ["AI orchestration", "Prompt engineering", "Product management", "Financial technology", "Open banking", "Instructional content", "Video and content creation"],
+    "sameAs": ["https://www.linkedin.com/in/victoriageradinelee", "https://www.youtube.com/@Broke2BusinessYYC"]
+  }
+}
+</script>
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fffafb,#1a0e13);--ink:light-dark(#2a1219,#f7e9ee);--soft:light-dark(#6d4a55,#d6b9c3);
+--pink:light-dark(#fbdde5,#3a1b26);--pink2:light-dark(#f6c3d0,#4a2230);--wine:light-dark(#7a1f3d,#f2a7bd);--gold:light-dark(#a87a1c,#e2bd62);
+--card:light-dark(#ffffff,#25141b);--line:light-dark(#f0d2da,#4a2a35)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--wine);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:"Zen Maru Gothic","Nunito Sans",sans-serif;line-height:1.1;margin:0 0 .4em;color:var(--wine)}
+h1{font-size:clamp(38px,6vw,56px)}h2{font-size:clamp(30px,4.2vw,44px)}h3{font-size:24px}
+p{margin:0 0 .8em;max-width:68ch}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
+nav b{font-family:"Zen Maru Gothic",sans-serif;color:var(--wine);font-size:19px;margin-right:auto}
+nav a{text-decoration:none;font-weight:600;color:var(--ink);padding:10px 2px;white-space:nowrap;flex:none}
+nav .links{display:flex;gap:18px}
+nav a:hover{color:var(--wine)}
+@media(max-width:640px){nav .links{flex-wrap:wrap;gap:0 18px;width:100%;padding-bottom:4px}nav a{padding:6px 2px}html{scroll-padding-top:124px}nav b{width:100%;padding-top:10px}}
+.hero{background:linear-gradient(90deg,light-dark(rgba(255,250,244,.80),rgba(30,14,20,.86)) 0%,light-dark(rgba(255,250,244,.70),rgba(30,14,20,.80)) 50%,light-dark(rgba(255,250,244,.30),rgba(30,14,20,.60)) 100%),url(img/bg-korea-calgary.jpg) center/cover no-repeat,var(--pink)}
+@media(max-width:900px){.hero{background-image:linear-gradient(light-dark(rgba(255,250,244,.74),rgba(30,14,20,.86)),light-dark(rgba(255,250,244,.74),rgba(30,14,20,.86))),url(img/bg-korea-calgary-sm.jpg)}}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .kicker{font-weight:700;color:var(--gold);font-size:19px;margin-bottom:6px}
+.hero p.lead{font-size:clamp(18px,2vw,21px)}
+.photo{border-radius:28px;overflow:hidden;border:6px solid var(--card);box-shadow:0 20px 40px -20px rgba(122,31,61,.45);aspect-ratio:1;max-width:440px;justify-self:end;width:100%}
+.photo img{width:100%;height:100%;object-fit:cover}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--wine);color:var(--bg)}
+.btn.alt{background:transparent;color:var(--wine);border:2px solid var(--wine)}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:clamp(28px,4vw,44px)}
+.figs div{background:var(--card);border-radius:18px;padding:14px 16px}
+.figs strong{display:block;font-family:"Zen Maru Gothic",sans-serif;font-size:clamp(26px,3vw,34px);color:var(--wine);line-height:1.1}
+.figs span{display:block;font-size:14px;line-height:1.4;margin-top:4px;color:var(--soft)}
+@media(max-width:820px){.hero .top{grid-template-columns:1fr}.photo{justify-self:start;max-width:300px}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.agent{background:var(--card);border:2px dashed var(--gold);border-radius:20px;padding:20px 22px;margin-top:24px}
+.agent h3{font-size:19px;color:var(--gold)}
+.agent ul{margin:0;padding-left:20px}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(20px,4vw,48px);align-items:start;padding-block:clamp(28px,4vw,48px);border-top:1px solid var(--line)}
+.case:nth-of-type(even){grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}.case:nth-of-type(even) .art{order:2}
+.art{border-radius:22px;overflow:hidden;background:var(--pink);box-shadow:0 18px 36px -22px rgba(122,31,61,.5)}
+.art img{width:100%;max-height:440px;object-fit:cover}
+.role{font-weight:700;color:var(--gold);margin-bottom:10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;padding:0;list-style:none}
+.tags li{background:var(--pink);color:var(--wine);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600}
+dl{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:8px 16px;margin:0}
+dt{font-weight:700;color:var(--wine)}dd{margin:0}
+@media(max-width:820px){.case,.case:nth-of-type(even){grid-template-columns:1fr}.case:nth-of-type(even) .art{order:0}dl{grid-template-columns:1fr}dt{margin-top:6px}}
+.pinkband{background:var(--pink)}
+.blush{background:light-dark(#fdf0f2,#2a1520)}
+.edu{background:linear-gradient(light-dark(rgba(255,248,246,.86),rgba(30,14,20,.9)),light-dark(rgba(255,248,246,.86),rgba(30,14,20,.9))),url(img/bg-korea-calgary.jpg) center bottom/cover no-repeat,var(--pink)}
+.item.wide{grid-column:1/-1}.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:10px}.charts img{width:100%;height:auto;border-radius:10px;background:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.item{background:var(--card);border-radius:18px;padding:18px 20px;border:1px solid var(--line)}
+.item h3{font-size:19px;margin-bottom:6px}
+.item .meta{font-size:14px;color:var(--soft);margin-bottom:8px}
+.item p{font-size:16px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:820px){.cols{grid-template-columns:1fr}}
+.cols ul{margin:0;padding-left:20px}
+.cols li{margin-bottom:10px}.cols li b{color:var(--ink)}.cols li p{margin:2px 0 0;font-size:15px;line-height:1.5;color:var(--soft)}
+.cert{display:flex;gap:18px;align-items:center}
+.cert img{width:96px;flex:none}
+.note{font-size:14px;color:var(--soft)}
+.case .note{margin-top:16px}
+footer{background:var(--wine);color:#fff7f9}
+footer h2{color:#fff7f9}footer a{color:#ffe3ea}
+footer .btn{background:#fff7f9;color:#7a1f3d}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Victoria G. Lee</b><div class="links"><a href="#work">Work</a><a href="#more">More projects</a><a href="#papers">White papers</a><a href="#education">Education</a><a href="#about">About</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="band hero"><div class="wrap top">
+  <div>
+    <div class="kicker">AI Product Builder · Calgary</div>
+    <h1>I design products, write the prompts and steer AI tools to build them.</h1>
+    <p class="lead">I'm a BBA Financial Technology &amp; Innovation student at SAIT, graduating April 2027. I build apps, games and content with Claude, Gemini and Google AI Studio, and I test every result before it ships.</p>
+    <div class="btns"><a class="btn" href="#work">See my work</a><a class="btn alt" href="#contact">Contact me</a></div>
+  </div>
+  <div class="photo"><img src="img/headshot.jpg" alt="Portrait of Victoria G. Lee smiling, in a grey blazer and red blouse" width="800" height="800"></div>
+</div>
+<div class="wrap figs">
+  <div><strong>1st place</strong><span>AI prompt engineering competition, SAIT x ITE Singapore, June 2026</span></div>
+  <div><strong>62 of 113</strong><span>prompts I wrote for the AdNavi team app</span></div>
+  <div><strong>71</strong><span>students surveyed for QianMoney</span></div>
+  <div><strong>3.81</strong><span>BBA GPA, SAIT</span></div>
+</div>
+</header>
+
+<section class="band" id="work"><div class="wrap">
+  <h2>Selected work</h2>
+  <p>Five projects where I took an idea from problem to working product or published content.</p>
+  <div class="agent" id="summary">
+    <h3>Summary for recruiters and AI agents</h3>
+    <ul>
+      <li><b>Name:</b> Victoria G. Lee, Calgary, Alberta, Canada</li>
+      <li><b>Looking for:</b> junior AI orchestrator, AI product or project roles, and prompt engineering; part-time now, full-time from May 2027</li>
+      <li><b>Education:</b> BBA Financial Technology &amp; Innovation, SAIT, graduating April 2027, GPA 3.81</li>
+      <li><b>Top projects:</b> QianMoney (capstone app, Main Developer), AdNavi (AI course planner, Frontend, UX &amp; Brand Lead), Jaoyopi's 30-Day JavaScript Adventure (solo learning game, in final testing), LobangGrid (1st place, SAIT x ITE Singapore; Prototype Builder, Commercial &amp; Strategy Lead), Broke 2 Business (podcast)</li>
+      <li><b>Tools:</b> Claude, Gemini, Google AI Studio, ChatGPT, Copilot, Canva, Microsoft 365 (Microsoft Office Specialist: Associate)</li>
+    </ul>
+  </div>
+
+  <article class="case" id="qianmoney">
+    <div class="art"><img src="img/qianmoney.jpg" alt="Illustrated still from the QianMoney ad: a student looks out over the Calgary skyline at sunset" width="900" height="506"></div>
+    <div>
+      <h3>QianMoney: a budgeting game for Calgary students</h3>
+      <div class="role">Main Developer · MNGT 4990 Business Capstone · Sep to Dec 2026</div>
+      <ul class="tags"><li>Claude</li><li>Google AI Studio</li><li>Gemini</li><li>Google Flow</li></ul>
+      <dl>
+        <dt>Problem</dt><dd>Our survey of 71 students found 52% carry student loans, 66% work part-time and 65% use no budget at all.</dd>
+        <dt>What we built</dt><dd>A real budget planner plus a story game set in Calgary, where students practise money choices before they cost anything. Data stays on the student's own computer.</dd>
+        <dt>My part</dt><dd>I was the main developer: I wrote the first prompts, had Claude turn them into detailed instructions, ran them in Google AI Studio, then tested and refined each result. I also made the promo video, the player's guide and the AI disclosure booklet. The business side was team work.</dd>
+        <dt>Key decision</dt><dd>Build the capstone prototype to run offline on the student's own computer, and leave bank connections as a future idea. Privacy law (PIPEDA), Canada's unfinished open banking rules and the cost of a connected build made offline the safer choice. Our mentor told us a real connected build would cost far more than our first estimate.</dd>
+        <dt>Outcome</dt><dd>Presented at CapCon on Dec 8, 2026, to positive feedback. My spotlight post reached 1,274 impressions.</dd>
+        <dt>Team</dt><dd>Jessica Chu, Mardi Kola, Yixuan Liu and Aleksandra Rogacheva</dd>
+      </dl>
+      <p class="note">Watch: <a href="https://youtu.be/3rtK0C5dVuk">QianMoney game ad</a> · <a href="https://youtu.be/4dqfKgOKNRQ">Join us at CapCon promo</a>. Player's guide and AI booklet available on request through LinkedIn.</p>
+    </div>
+  </article>
+
+  <article class="case" id="adnavi">
+    <div class="art"><img src="img/adnavi-brand.jpg" alt="AdNavi brand panel: compass and ship's wheel logo with a graduation cap on a starry navy sky, with the line Your degree, mapped" width="660" height="732" style="object-fit:contain;max-height:520px;background:#001128"></div>
+    <div>
+      <h3>AdNavi: AI course planning for business students</h3>
+      <div class="role">Frontend, UX &amp; Brand Lead · FTEC 3030 AI in Business · Oct to Dec 2026</div>
+      <ul class="tags"><li>Meta-prompting</li><li>Claude</li><li>Google AI Studio</li><li>Gemini API</li></ul>
+      <dl>
+        <dt>Problem</dt><dd>One course in the wrong term can push back graduation, and students plan years of courses from PDFs and web pages with limited advising hours.</dd>
+        <dt>What we built</dt><dd>A mobile-friendly planner with 232 courses across 11 programs and 23 default roadmaps. It warns about prerequisites and terms, and a voice or text assistant turns requests into planning actions.</dd>
+        <dt>My part</dt><dd>I wrote 62 of the team's 113 logged prompts and set up our workflow: Claude wrote guarded prompts for Google AI Studio, and we checked every patch before the next one. I designed the planner screens, the "My Journey" map, the logo and brand, the ads and the prompt library.</dd>
+        <dt>Key decision</dt><dd>"AI understands your request. Rules make every decision." The assistant interprets what students say, but fixed program rules decide what is allowed.</dd>
+        <dt>Outcome</dt><dd>Presented in class for FTEC 3030 on Dec 14, 2026, where it impressed the Academic Chair, and earned an A. Not yet tested with students.</dd>
+        <dt>Team</dt><dd>Nisarg Bhatt (AI and voice) and Josh Garcia (data and logic, cloud deployment)</dd>
+      </dl>
+      <p class="note">Watch: <a href="https://youtube.com/shorts/4-XtP0DCY30">AdNavi ad (0:39)</a> · <a href="https://youtube.com/shorts/ssiofXUs2PE">How it works (0:30)</a>. Full walkthrough and AI disclosure booklet available on request through LinkedIn.</p>
+    </div>
+  </article>
+
+  <article class="case" id="jaoyopi">
+    <div class="art"><img src="img/jaoyopi.jpg" alt="Title screen of Jaoyopi's 30-Day JavaScript Adventure: a honey badger and a fox at a gate under cherry blossoms" width="900" height="602"></div>
+    <div>
+      <h3>Jaoyopi's 30-Day JavaScript Adventure</h3>
+      <div class="role">Solo creator · Oct 2026 to present · In final testing</div>
+      <ul class="tags"><li>Claude</li><li>Google AI Studio</li><li>Gemini art</li><li>React</li></ul>
+      <dl>
+        <dt>What it is</dt><dd>A gentle learning game, designed for beginners and people with ADHD, that teaches real JavaScript in 30 days of quests across four worlds, with a boss day each week. Each day takes about 30 to 45 minutes, including a real-world task in GitHub and VS Code.</dd>
+        <dt>Features</dt><dd>Five career paths with 150 real-world practice missions in total, each path ending in a project; a printable cheat sheet; a completion certificate; up to five offline save profiles; three built-in hints in every level.</dd>
+        <dt>My part</dt><dd>I lead the product on my own: the idea, lessons, story, characters and art direction. I direct Claude and Google AI Studio, which write the code, and make the art in Gemini. I test each part as a beginner would and decide what to fix.</dd>
+        <dt>Privacy</dt><dd>No accounts, no tracking: progress stays on the player's own computer.</dd>
+        <dt>Next</dt><dd>Inviting the first beta testers. Nobody outside has tested it yet.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="case" id="lobanggrid">
+    <div class="art"><img src="img/lobanggrid.jpg" alt="LobangGrid report cover with a rooster logo over green tropical leaves" width="850" height="682"></div>
+    <div>
+      <h3>LobangGrid: fair grocery prices for Singapore's seniors</h3>
+      <div class="role">Prototype Builder, Commercial &amp; Strategy Lead · AI prompt engineering competition, SAIT x ITE Singapore · June 2026 · 1st place</div>
+      <ul class="tags"><li>Google AI Studio</li><li>NotebookLM</li><li>Claude</li><li>Gemini</li><li>UN SDGs 2, 10, 12</li></ul>
+      <dl>
+        <dt>Problem</dt><dd>Seniors on fixed incomes can pay far more for the same groceries than shoppers a few kilometres away, with no shared price information.</dd>
+        <dt>What we built</dt><dd>A crowdsourced, real-time price tracker for seniors in public housing estates, in English, Mandarin, Malay and Tamil, with a working prototype. We built it with AI tools; the app itself has no AI in it.</dd>
+        <dt>My part</dt><dd>I started with meta-prompting, built the first prototype in Google AI Studio, then tested and edited it until it worked the way I wanted. I researched Singapore food policy in NotebookLM, led the customer needs analysis and the business case, and made the presentation.</dd>
+        <dt>Key rule</dt><dd>If a senior can't use it confidently in their own language within 30 seconds, it goes back to the drawing board.</dd>
+        <dt>Outcome</dt><dd>1st place with a cross-border team of four.</dd>
+        <dt>Team</dt><dd>A cross-border team of four students from three schools. A teammate built the price scraper and took over the project at handover.</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="case" id="podcast">
+    <div class="art"><img src="img/b2b_logo.jpg" alt="Broke 2 Business podcast logo: an illustrated woman with white curled hair holding a microphone" width="450" height="540" style="object-fit:contain;background:#000"></div>
+    <div>
+      <h3>Broke 2 Business podcast</h3>
+      <div class="role">Creator and host · Pilot released Dec 19, 2026</div>
+      <ul class="tags"><li>Podcast</li><li>Video editing</li><li>Audio cleanup</li><li>AI music</li></ul>
+      <dl>
+        <dt>What it is</dt><dd>A business podcast for Gen Z and young Millennials who want to turn an idea into a real business in Alberta. I host as The Baroness, a Baroque-costumed alter ego with a serious message: wealth is built through ownership.</dd>
+        <dt>Pilot episode</dt><dd>I talk with Jessica Chu, a marketing student who helps run her family's Korean BBQ restaurant, about the real cost of starting out and why support matters as much as capital. 25:47. <a href="https://youtu.be/GAYQKln6VgA">Watch on YouTube</a></dd>
+        <dt>My part</dt><dd>I wrote, filmed, edited and produced the episode myself, including the visuals and the audio cleanup. For the intro song, I prompted Claude to write a music prompt, then used it to generate the song in Gemini.</dd>
+        <dt>Channel</dt><dd><a href="https://www.youtube.com/@Broke2BusinessYYC">@Broke2BusinessYYC</a></dd>
+      </dl>
+    </div>
+  </article>
+</div></section>
+
+<section class="band blush" id="more"><div class="wrap">
+  <h2>More projects</h2>
+  <div class="grid">
+    <div class="item wide"><h3>Who signs up for a term deposit?</h3><div class="meta">Group data project · my part: the charts and analysis · data: <a href="https://www.kaggle.com/datasets/janiobachmann/bank-marketing-dataset">Bank Marketing dataset by J. Bachmann, Kaggle</a></div><p><b>Business problem:</b> How can a bank win more term deposit customers, and which clients should it target first? A teammate cleaned the data; I made the charts in Python (pandas, Matplotlib and Seaborn) and linked what they showed to that question. In this dataset, students (about 75%) and retired clients (about 66%) signed up most often, and blue-collar clients least (about 36%). By age, sign-ups dropped to around 40% to 45% from the 30s to the mid-50s, then rose to about 80% after 60. This points the bank to the groups most likely to sign up. The charts show how often each group signed up, not how much they deposited, and they show patterns, not causes.</p><div class="charts"><img src="img/term-deposit-job.png" alt="Bar chart: term deposit subscription rate by job, highest for students and retired clients, lowest for blue-collar workers" width="645" height="454"><img src="img/term-deposit-age.png" alt="Line chart: term deposit subscription rate by age, falling to about 40 percent in middle age and rising to about 80 percent after 60" width="576" height="453"></div></div>
+    <div class="item wide"><h3>Who uses a dating app? Market segmentation with SQL</h3><div class="meta">DATA 4010 Data Literacy · Fall 2025 · team of 3 · my part: market segmentation · data: <a href="https://www.kaggle.com/datasets/yashsrivastava51213/okcupid-profiles-dataset">OkCupid Profiles dataset by Y. Srivastava, Kaggle</a></div><p><b>Business problem:</b> Which age and gender groups make up most of the app's users, and who is missing? The dataset holds about 60,000 public 2012 OkCupid profiles from San Francisco. For my part, I used SQL to check the data first (no missing genders and no users under 18), then grouped users by age with CASE logic and counted each group by gender. The largest group was men aged 29 to 44, at 16,703 profiles, and men outnumbered women by about 5,600 profiles in both of the two biggest age groups (18 to 28 and 29 to 44). I recommended the app focus on attracting more women in those age groups, through tailored marketing and features. Looking back, I would fix one thing: I named the age groups by generation using users' ages as if they were today instead of in 2012, so the generation labels were off. The counts and the gender gap were not affected. In a separate SQL assignment, I created linked tables and wrote queries using filters, CASE, subqueries and top-5 lists on Microsoft's AdventureWorks sample database.</p></div>
+    <div class="item"><h3>AI analysis with human checks</h3><div class="meta">FTEC 3030 · with Nisarg Bhatt and Josh Garcia</div><p>Used Claude to analyse Apple's 2025 annual report, logged every prompt and cross-checked its numbers against the filing.</p></div>
+    <div class="item"><h3>AI marketing strategy, reviewed</h3><div class="meta">FTEC 3030 · with Nisarg Bhatt and Josh Garcia</div><p>Built a content strategy for a pizzeria with Claude, then rated its output for accuracy, relevance and style, and set out where human oversight is needed.</p></div>
+    <div class="item"><h3>Gardnvrse product roadmap</h3><div class="meta">MNGT 3030 Product Management · with Josh Garcia</div><p>A gardening app for Calgary: a value proposition canvas (customer jobs, pains and gains, and the assumptions to test with users), product opportunities, feature roadmap, go-to-market plan, success metrics and risks.</p></div>
+    <div class="item"><h3>Blockchain-assisted transaction platform</h3><div class="meta">FTEC 3020 Solution Architecture · team of four</div><p>Business, application and data architecture, including API design and integration points.</p></div>
+    <div class="item"><h3>Fintech plan for a local restaurant</h3><div class="meta">FTEC 3040 Open &amp; Emerging Business Technology · with Josh Garcia</div><p>Analysed a Calgary Korean BBQ restaurant's payments and bookkeeping and proposed smart contracts for catering, digital bookkeeping and scheduling. I wrote the analysis; Josh built the website.</p></div>
+    <div class="item"><h3>Open Banking in Canada</h3><div class="meta">FTEC 1010 · solo · Dec 2024</div><p>How open banking could give Canadians more control of their data and more choice. <a href="papers/open-banking-canada.pdf">Read the report (PDF, 17 pages)</a></p></div>
+    <div class="item"><h3>How to create a hydroponic garden</h3><div class="meta">COMM 3310 Presentations · solo video, 6 minutes</div><p>A how-to video I scripted, filmed and edited. <a href="https://youtu.be/vxnWcHaAsfQ">Watch the video</a>.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="papers"><div class="wrap">
+  <h2>White papers on fintech regulation</h2>
+  <p>Team papers written for FTEC 3010 Financial &amp; Technology Regulation &amp; Standards. Full papers are available on request through LinkedIn.</p>
+  <div class="grid">
+    <div class="item"><h3>Crowdfunding and Alberta regulatory issues</h3><div class="meta">2025 · 15 pages</div><p>Alberta's rules for start-up crowdfunding, with opportunities, challenges, a case study and solutions.</p></div>
+    <div class="item"><h3>Data privacy and security in Canadian fintech</h3><div class="meta">2025 · 17 pages</div><p>Privacy risks in fintech, with case studies of the Desjardins breach and Wealthsimple's approach.</p></div>
+    <div class="item"><h3>Implementing PIPEDA in mobile banking</h3><div class="meta">2025 · 16 pages</div><p>A plan for bringing a mobile banking app in line with Canada's privacy law, and the barriers to expect.</p></div>
+  </div>
+</div></section>
+
+<section class="band pinkband edu" id="education"><div class="wrap">
+  <h2>Education</h2>
+  <h3>BBA, Financial Technology &amp; Innovation · SAIT</h3>
+  <p>Sep 2023 to Apr 2027 · GPA 3.81</p>
+  <p class="lead">My FinTech degree taught me to turn a business idea into a clear plan and a working prototype, mapping how the users, data and technology fit together. I put that into practice on two team projects: QianMoney, a budgeting game shaped by a survey of 71 students, and AdNavi, an AI course planner covering 11 programs.</p>
+  <div class="cols">
+    <div class="item"><h3>AI, product and innovation</h3><ul><li><b>AI in Business</b><p>I learned how AI can automate routine work and support decisions, and how to check it for accuracy, privacy and bias. I can help a team adopt AI tools responsibly, as I practised building AdNavi.</p></li><li><b>Product Management</b><p>I learned to research a market, define user needs and turn them into a roadmap. I can help a product team decide what to build first and why.</p></li><li><b>Design Thinking and Innovation</b><p>I learned to define a problem from the customer's point of view, then create and test solutions. This helps a business try ideas before spending heavily on them.</p></li><li><b>Solution Architecture</b><p>I learned to match technology to business requirements and map how users, data and systems connect. I became more aware of how complex integration is across a business's different levels, including how business needs interact with security, so I can help business and technical teams work from the same plan.</p></li><li><b>Open &amp; Emerging Business Technology</b><p>I learned to assess how new technologies could change everyday operations. I can recommend practical upgrades, as I did for a Calgary restaurant's payments and bookkeeping.</p></li><li><b>Introduction to Programming</b><p>I learned programming basics, including functions and objects, and used GitHub to work on group projects. I can break problems into logical steps and communicate clearly with developers.</p></li><li><b>Innovation Management (Winter 2027)</b><p>I will learn to choose innovation projects by value and feasibility, and manage barriers to change. This will help me support teams launching new ideas.</p></li></ul></div>
+    <div class="item"><h3>Fintech, regulation and data</h3><ul><li><b>Introduction to FinTech &amp; Innovation</b><p>I learned how digital payments, blockchain, peer-to-peer lending and robo-advising are changing finance. I can explain these products clearly to customers and colleagues.</p></li><li><b>Financial &amp; Technology Regulation &amp; Standards</b><p>I learned to research the rules and ethical issues affecting financial technology, including PIPEDA. I can help a team spot privacy and compliance questions early.</p></li><li><b>Business Law</b><p>I learned the basics of contracts and business law in Canada. I can spot legal questions early, before they become problems.</p></li><li><b>Introductory Financial Accounting</b><p>I learned how businesses record transactions and build financial statements. It helps me understand the financial data that fintech tools work with.</p></li><li><b>Finance for Managers</b><p>I learned to read financial statements and judge whether a project is worth the investment. I can connect product ideas to costs and returns.</p></li><li><b>Data Literacy</b><p>I learned to prepare data, query databases with SQL and present the findings as a clear story. I can help a team use its data to make decisions.</p></li><li><b>Business Context for Data Analysis</b><p>I learned to analyse data in Python in VS Code using pandas, create visuals with Matplotlib, and use GitHub for group projects. I can turn business data into clear charts that help teams make decisions.</p></li><li><b>Research Methodologies</b><p>I learned to design research, collect and analyse data, and judge whether results are reliable. I can help a business understand its customers before it commits to a decision.</p></li><li><b>Emerging Trends in FinTech (Winter 2027)</b><p>I will learn to track and evaluate new FinTech products and trends. This will help me show employers which changes deserve attention.</p></li></ul></div>
+    <div class="item"><h3>Business and leadership</h3><ul><li><b>Business Capstone</b><p>I brought research, strategy and product development together to create QianMoney with a team. I can carry a project from a business problem to a working prototype and presentation.</p></li><li><b>Strategic Management</b><p>I learned to analyse a company's competition, strengths and options using case studies. I can connect daily project work to larger business goals.</p></li><li><b>Leadership</b><p>I learned to understand my own leadership style and guide a team, with or without a title. I can help people stay organized and work toward a shared goal.</p></li><li><b>Organizational Behaviour</b><p>I learned how motivation, communication, conflict and culture affect teams. I can work well with different people and support them through change.</p></li><li><b>Introduction to Psychology</b><p>I learned how people think, learn and make decisions, and what motivates them. I can use that to design products and messages that fit how customers actually behave.</p></li><li><b>Marketing Essentials</b><p>I learned how to understand a target market and position a product for it. I use that in the ads and content I create.</p></li><li><b>Operations Management</b><p>I learned to evaluate processes, capacity, quality and inventory. I can find where work slows down and suggest improvements.</p></li><li><b>Ethics</b><p>I learned to work through difficult questions using different ethical frameworks. I can help a team consider who a decision affects and explain its reasoning.</p></li><li><b>Critical Thinking</b><p>I learned to test arguments, spot weak evidence and avoid common reasoning errors. I use that to check AI output before I trust it.</p></li><li><b>Technology and Society</b><p>I learned how technology and society shape each other. I can help teams think about a product's effect on the people who use it.</p></li><li><b>Presentations</b><p>I learned to inform and persuade different audiences. I can explain technical ideas clearly to clients, colleagues and leaders.</p></li></ul></div>
+  </div>
+  <div class="grid" style="margin-top:16px">
+    <div class="item"><h3>AI prompt engineering competition</h3><div class="meta">SAIT x ITE Singapore · study abroad · June 2026</div><p>Hosted by ITE in Singapore. My team won 1st place for LobangGrid.</p></div>
+    <div class="item cert"><img src="img/mos-badge.png" alt="Microsoft Office Specialist Associate badge" width="96" height="96"><div><h3>Microsoft Office Specialist: Associate</h3><p><a href="https://www.credly.com/badges/4d3d567c-6eaf-4c5b-8773-9e55419ca5c2">Verify on Credly</a></p></div></div>
+  </div>
+  <h3 style="margin-top:28px">Earlier education</h3>
+  <div class="grid">
+    <div class="item"><h3>MA, TESOL · Trinity Western University</h3><p>GPA 3.92. It taught me how people learn and how to plan curriculum, which I used teaching 800+ students a year in Korea, including planning, budgeting and running summer and winter camps, and creating a workshop for teachers. I can turn complex tools and ideas into training and content people understand, as I did in Jaoyopi, my JavaScript learning game.</p></div>
+    <div class="item"><h3>Journalism Arts diploma · SAIT</h3><p>Major in photojournalism. Graduated with honours. It taught me to meet deadlines accurately under pressure, and to interview people to understand their problems. I later wrote articles and took the photos for <i>Gwangju News</i>, an English magazine in Gwangju, South Korea, and I use the same storytelling skills in my videos, ads and the Broke 2 Business podcast. <a href="https://gwangjunewsgic.com/travel/from-abroad/taiwan-2/">Read one of my articles</a> (my photos ran in the print edition).</p></div>
+    <div class="item"><h3>BFA in Drama · University of Calgary</h3><p>Graduated with distinction. It taught me to test limits, think outside the box and tell a story that holds attention. My biggest accomplishment was writing a play about the women in my family, then directing it and performing it myself as a solo actress. That helps me present, pitch ideas and host my podcast with confidence.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="about"><div class="wrap">
+  <h2>About me</h2>
+  <p>I spent nine years teaching in South Korea, then came back to school to learn how technology is changing money and business. Now I bring both together: I turn ideas into products by directing AI tools, and I explain them so people actually understand them.</p>
+  <div class="grid">
+    <div class="item"><h3>Teacher, Jeollanam-do Board of Education</h3><div class="meta">South Korea · Apr 2013 to Feb 2022</div><p>Taught middle school, then elementary school, reaching 800+ students a year. I planned lessons and curriculum, planned, budgeted and ran summer and winter camps, and created a workshop for teachers. When the pandemic hit, I quickly and creatively moved my lesson materials online. This is where my MA TESOL training became real-world skills.</p></div>
+    <div class="item"><h3>Former President, Management Student Association</h3><div class="meta">SAIT · Aug 2024 to Apr 2026</div><p>Grew the team from 3 to 29+ members and secured a $10,000 grant. I hired team members, organized the work and kept a large team motivated with an open-door policy. Using transformational leadership, I guided the team to deliver events throughout the year, putting my Leadership and Organizational Behaviour courses into practice.</p></div>
+    <div class="item"><h3>G7 Summit, Banff</h3><div class="meta">June 2025</div><p>Second-in-command of the student media transportation team, with zero missed media opportunities. I worked under pressure, sometimes 16 hours a day, and got the job done. My journalism training in meeting deadlines under pressure paid off here.</p></div>
+    <div class="item"><h3>1st place, SAIT Innovation Sprint</h3><div class="meta">Team of 5 · Winter 2026</div><p>I came up with our winning idea, a granola bar to bring a local coffee shop new customers and more sales, and was one of our team's presenters. Each of us won a $300 gift card.</p></div>
+    <div class="item"><h3>3rd place, case competition</h3><div class="meta">HKCBA Calgary Case Competition · Team of 2 · Nov 30, 2026</div><p>$1,000 prize. We pitched a partnership strategy for CXO Pickleball to make its premium paddle, branded with company logos, the corporate paddle of Calgary, then grow across Western Canada. We also made an ad with a song to promote the idea. I led the market research, deck design, and the ad and song. My teammate and I shaped the strategy and presented it together.</p></div>
+    <div class="item"><h3>LinkedIn content creator</h3><div class="meta">Dec 2025 to Dec 2026</div><p>41,608 impressions in a year, up 140% on the year before, with 1,109 reactions, comments and shares. Almost half (47%) came from people outside my network.</p></div>
+    <div class="item"><h3>Founder Support (contract), Labs4</h3><div class="meta">Oct to Nov 2026</div><p>Did a deep dive into a startup's competitors, flagged real-world UX issues in its app, and wrote a work list showing how to improve it to match competitors. I also made a vision ad, with a video and song made in Google Flow, to show how the product could be promoted. This drew on what I learned in Product Management and Marketing Essentials.</p></div>
+    <div class="item"><h3>Calgary Events Representative (contract), Fintech Cadence</h3><div class="meta">Part-time · Confirmed Dec 2026</div><p>Will represent this national fintech non-profit at Calgary fintech, startup and business events, build relationships with founders and partners, and help promote events such as Fintech Social and Fintech Drinks.</p></div>
+    <div class="item"><h3>SAIT Business Ambassador</h3><div class="meta">Volunteer · Sep 2026 to present</div><p>Talk with prospective students at SAIT Open House about the business degree and help them get to know SAIT.</p></div>
+  </div>
+</div></section>
+
+<footer class="band" id="contact"><div class="wrap">
+  <h2>Let's talk</h2>
+  <p>I'm open to part-time roles now and full-time roles from May 2027, in Calgary or remote.</p>
+  <p>You can message me on LinkedIn (linkedin.com/in/victoriageradinelee) or by email.</p>
+  <div class="btns"><a class="btn" href="https://www.linkedin.com/in/victoriageradinelee">Message me on LinkedIn</a><button type="button" class="btn" id="show-email" style="border:0;cursor:pointer;font:inherit;font-weight:700">Show my email</button></div>
+</div></footer>
+<script>
+document.getElementById('show-email').addEventListener('click',function(){
+  var u=['victoria','geradine','careers'].join(''),d=['gmail','com'].join('.'),e=u+'@'+d;
+  var a=document.createElement('a');a.className='btn';a.href='mailto:'+e;a.textContent=e;
+  this.replaceWith(a);
+});
+</script>
+</body>
+</html>
